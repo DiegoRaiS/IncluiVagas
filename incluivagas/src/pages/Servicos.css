@@ -1,0 +1,118 @@
+/* Reutilizando a base estrutural para evitar a faixa branca */
+.main-page-wrapper {
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.theme-gradient {
+  background: linear-gradient(135deg, #4ed3e5 0%, #082042 50%, #030a16 100%);
+}
+
+.servicos-inner-content {
+  width: 100%;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Barra de Título (Azul Escuro Sólido) */
+.servicos-header-bar {
+  background-color: #111d36;
+  width: 100%;
+  padding: 35px 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.servicos-header-bar h2 {
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+/* Container dos Cards */
+.servicos-cards-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  padding: 100px 20px;
+  flex-wrap: wrap;
+}
+
+/* Estilo Individual dos Cards de Contato */
+.servicos-contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #ffffff;
+  min-width: 300px;
+}
+
+/* Sincronizado exatamente com o nome da classe do JSX */
+.servicos-circle-icon {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border: 1px solid rgba(78, 211, 229, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.servicos-contact-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+}
+
+/* Linha com Logo + Texto (Gmail/Whats) */
+.servicos-detail-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background-color: rgba(0, 0, 0, 0.2);
+  padding: 12px 25px;
+  border-radius: 40px;
+  transition: transform 0.2s;
+}
+
+.servicos-detail-row:hover {
+  transform: scale(1.05);
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.contact-logo {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+.servicos-detail-row span {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Ajustes Responsivos */
+@media (max-width: 800px) {
+  .servicos-cards-container {
+    flex-direction: column;
+    gap: 60px;
+    padding: 50px 20px;
+  }
+  
+  .servicos-header-bar h2 {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,143 @@
+/* Layout Base unificado com a estrutura da Home e Empresas */
+.main-page-wrapper {
+  min-height: 100vh; /* Alterado para ocupar a tela inteira */
+  padding-top: 90px; /* Espaço seguro para o Header fixo de 70px */
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 40px;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.theme-gradient {
+  background: linear-gradient(135deg, #4ed3e5 0%, #082042 50%, #030a16 100%);
+}
+
+.saibamais-inner {
+  width: 100%;
+  max-width: 1200px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Barra do Botão Voltar */
+.voltar-bar-layout {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 30px; /* Ajustado ligeiramente para harmonizar o espaço */
+}
+
+.voltar-btn-link {
+  color: #030a16;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+  background-color: #ffffff;
+  padding: 10px 24px;
+  border-radius: 25px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  letter-spacing: 1px;
+  transition: all 0.2s ease;
+}
+
+.voltar-btn-link:hover {
+  background-color: #4ed3e5;
+  color: #ffffff;
+  transform: translateX(-3px);
+}
+
+.arrow-icon {
+  font-size: 12px;
+}
+
+/* Grid de Organização dos Cards */
+.saibamais-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  width: 100%;
+  align-items: stretch;
+}
+
+/* Estrutura do Card de Informações */
+.info-profile-card {
+  background-color: #204b89; /* Azul dos cards */
+  color: #ffffff;
+  padding: 40px 25px;
+  border-radius: 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  position: relative;
+  margin-top: 30px;
+}
+
+/* Container do círculo de imagem */
+.card-image-circle-container {
+  width: 130px;
+  height: 130px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+  padding: 6px;
+  box-sizing: border-box;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Configuração interna para renderizar as imagens importadas redondas */
+.card-image-circle-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ajustado para preencher o círculo sem distorcer as fotos */
+  border-radius: 50%;
+}
+
+/* Títulos e Conteúdos internos */
+.info-profile-card h2 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.info-profile-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  opacity: 0.95;
+  text-align: center;
+}
+
+/* Responsividade para Telas Menores (Tablets e Celulares) */
+@media (max-width: 950px) {
+  .main-page-wrapper {
+    padding-top: 85px; /* Ajuste sutil do topo no mobile */
+  }
+  
+  .saibamais-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .info-profile-card {
+    margin-top: 10px;
+    padding: 30px 20px;
+  }
+}

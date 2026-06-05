@@ -1,0 +1,190 @@
+/* ==========================================================================
+   ESTILOS GERAIS DA ESTRUTURA DA PÁGINA
+   ========================================================================== */
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #1d1d1d;
+}
+
+button {
+  font-family: inherit;
+}
+
+.pagina {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #1d1d1d;
+  padding: 0; 
+}
+
+.tela {
+  width: 100%;
+  overflow: hidden;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ==========================================================================
+   TÍTULO DA SEÇÃO
+   ========================================================================== */
+.titulo {
+  background: #084a80;
+  color: white;
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  padding: 12px 10px;
+  width: 100%;
+}
+
+/* ==========================================================================
+   CONTEÚDO E CONTEINER DAS EMPRESAS
+   ========================================================================== */
+.conteudo {
+  flex: 1;
+  min-height: calc(100vh - 230px);
+  background: linear-gradient(90deg, #58d7df 0%, #0864cc 45%, #020617 100%);
+  position: relative;
+  padding: 30px 40px 45px 72px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+.conteudo::-webkit-scrollbar {
+  width: 12px;
+}
+
+.conteudo::-webkit-scrollbar-track {
+  background: #031735;
+}
+
+.conteudo::-webkit-scrollbar-thumb {
+  background: #17c7df;
+  border-radius: 20px;
+}
+
+.lista-empresas {
+  position: relative;
+  z-index: 2;
+  padding-bottom: 20px;
+  max-width: 1400px; 
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   CARD DA EMPRESA INDIVIDUAL
+   ========================================================================== */
+.empresa {
+  position: relative;
+  margin-bottom: 45px;
+}
+
+.empresa:last-child {
+  margin-bottom: 0;
+}
+
+.linha-empresa {
+  position: absolute;
+  left: 0;
+  top: 70px;
+  width: 15px;
+  height: 205px;
+  background: #169ca5;
+  border-radius: 20px;
+}
+
+.empresa-cabecalho {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.marcador {
+  width: 54px;
+  height: 54px;
+  background: #050505;
+  border: 5px solid #17c7df;
+  border-radius: 50%;
+  color: #17c7df;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 700;
+  position: relative;
+  z-index: 3;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.marcador img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.empresa h2 {
+  margin: 0;
+  color: white;
+  font-size: 31px;
+  font-weight: 600;
+}
+
+.empresa a {
+  color: white;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-size: 30px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.empresa a:hover {
+  color: #58d7df;
+}
+
+/* ==========================================================================
+   GALERIA DE FOTOS (ROLAGEM HORIZONTAL)
+   ========================================================================== */
+.galeria {
+  margin-left: 28px;
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  width: calc(100% - 28px);
+  padding-bottom: 15px;
+  scroll-behavior: smooth;
+}
+
+.galeria::-webkit-scrollbar {
+  height: 10px;
+}
+
+.galeria::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.25);
+  border-radius: 20px;
+}
+
+.galeria::-webkit-scrollbar-thumb {
+  background: #17c7df;
+  border-radius: 20px;
+}
+
+.galeria img {
+  width: 380px; 
+  height: 220px;
+  object-fit: cover;
+  border-radius: 7px;
+  flex-shrink: 0;
+}

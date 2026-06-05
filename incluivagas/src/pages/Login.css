@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #57d6e7 0%,
+        #0d5bbf 55%,
+        #02152d 100%
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 110px 20px 40px 20px; /* Adicionado padding-top de 110px para dar espaço ao Header fixo */
+}
+
+.login-box {
+    width: 420px;
+    margin: 0 auto; /* Removido a margem fixa de 100px superior para centralizar melhor com o flex */
+    background-color: #0a4a87;
+    border-radius: 15px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    animation: aparecer 0.8s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
+
+.user-icon {
+    width: 120px;
+    height: 120px;
+    margin: -100px auto 10px; /* Ajustado sutilmente o espaçamento inferior do ícone */
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.login-box input[type="email"],
+.login-box input[type="password"] {
+    height: 45px;
+    border: none;
+    border-radius: 8px;
+    padding-left: 15px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.login-box input:focus {
+    outline: none;
+    border: 2px solid #33d6ff;
+    box-shadow: 0 0 10px rgba(51,214,255,0.5);
+}
+
+.options {
+    display: flex;
+    justify-content: flex-start; /* Ajustado pois agora só temos 1 item na div */
+    align-items: center;
+    color: white;
+    font-size: 14px;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+button {
+    height: 50px;
+    border: none;
+    border-radius: 8px;
+    background-color: #11b9c8;
+    color: white;
+    font-size: 24px; /* Ajustado levemente de 28px para encaixar sem quebras bruscas */
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.03);
+    background-color: #0fd7ea;
+}
+
+.login-box p {
+    color: white;
+    text-align: center;
+    font-size: 15px;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Ajuste fino para telas menores */
+@media (max-width: 480px) {
+    .container {
+        padding-top: 95px;
+    }
+    .login-box {
+        width: 100%;
+        padding: 30px 20px;
+    }
+}

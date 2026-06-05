@@ -1,0 +1,298 @@
+.edit-perfil-pagina {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4ed3e5 0%, #082042 50%, #030a16 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.edit-perfil-loading {
+  color: #ffffff;
+  font-size: 20px;
+  margin-top: 150px;
+  font-family: sans-serif;
+}
+
+.edit-perfil-conteudo {
+  width: 100%;
+  max-width: 1200px;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.edit-perfil-btn-voltar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  width: fit-content;
+  margin-bottom: 20px;
+  padding: 8px 0;
+}
+
+/* Container principal com o fundo azul do formulário */
+.edit-perfil-container-azul {
+  background-color: #0b315e;
+  width: 100%;
+  max-width: 800px;
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  box-sizing: border-box;
+  margin: 0 auto 50px auto;
+}
+
+.edit-perfil-titulo-principal {
+  font-size: 26px;
+  color: #ffffff;
+  margin: 0 0 8px 0;
+  font-weight: 600;
+}
+
+.edit-perfil-subtitulo {
+  font-size: 14px;
+  color: #9cdbe6;
+  margin: 0 0 35px 0;
+}
+
+.edit-perfil-formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Área circular para pré-visualizar a imagem de perfil */
+.edit-perfil-secao-foto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.edit-perfil-avatar-container {
+  position: relative;
+  width: 120px;
+  height: 120px;
+}
+
+.edit-perfil-img-preview {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #4ed3e5;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.edit-perfil-btn-camera {
+  position: absolute;
+  bottom: 0;
+  right: 4px;
+  background-color: #11b9c8;
+  border: 2px solid #0b315e;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.edit-perfil-btn-camera:hover {
+  transform: scale(1.1);
+  background-color: #4ed3e5;
+}
+
+.edit-perfil-txt-foto {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+  margin-top: 10px;
+}
+
+/* Estruturação das caixas de entrada tradicionais */
+.edit-perfil-grupo-input {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.edit-perfil-grupo-input label,
+.edit-perfil-grupo-lista label {
+  color: #4ed3e5;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.edit-perfil-grupo-input input,
+.edit-perfil-grupo-input textarea,
+.edit-perfil-input-row input {
+  background-color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 14px 18px;
+  font-size: 15px;
+  color: #333333;
+  width: 100%;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.edit-perfil-grupo-input textarea {
+  resize: vertical;
+}
+
+/* Container de linhas e tags dinâmicas */
+.edit-perfil-grupo-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.edit-perfil-input-row {
+  display: flex;
+  gap: 12px;
+}
+
+.edit-perfil-btn-add {
+  background-color: #11b9c8;
+  border: none;
+  color: #ffffff;
+  border-radius: 10px;
+  width: 52px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.edit-perfil-btn-add:hover {
+  background-color: #4ed3e5;
+}
+
+/* Tags de exibição dos itens adicionados */
+.edit-perfil-tags-preview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.edit-perfil-tag-item {
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Estilo detalhado para tags que contêm anexos de documentos */
+.edit-perfil-tag-item.curso-tag-doc {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 8px 16px;
+  border-radius: 12px;
+}
+
+.curso-tag-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.curso-tag-nome {
+  font-weight: 600;
+}
+
+.curso-tag-anexo {
+  font-size: 11px;
+  color: #4ed3e5;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.edit-perfil-tag-item.idiom-tag {
+  background-color: rgba(78, 211, 229, 0.1);
+  border-color: rgba(78, 211, 229, 0.3);
+  color: #4ed3e5;
+}
+
+.edit-perfil-btn-del-tag {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
+.edit-perfil-btn-del-tag:hover {
+  color: #ff6b6b;
+}
+
+/* DIMINUIÇÃO DAS DIMENSÕES DOS BOTÕES INFERIORES ACORDE O REQUISITADO */
+.edit-perfil-botoes-acao {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.edit-perfil-btn-cancelar {
+  background: none;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  padding: 8px 18px; /* Reduzido */
+  border-radius: 8px; /* Mais compacto */
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.edit-perfil-btn-cancelar:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.edit-perfil-btn-salvar {
+  background-color: #11b9c8;
+  border: none;
+  color: #ffffff;
+  padding: 8px 22px; /* Reduzido */
+  border-radius: 8px; /* Mais compacto */
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(17, 185, 200, 0.15);
+  transition: background 0.2s;
+}
+
+.edit-perfil-btn-salvar:hover:not(:disabled) {
+  background-color: #4ed3e5;
+}
+
+.edit-perfil-btn-salvar:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .edit-perfil-container-azul { padding: 25px 20px; }
+  .edit-perfil-botoes-acao { flex-direction: column-reverse; }
+  .edit-perfil-btn-cancelar, .edit-perfil-btn-salvar { width: 100%; }
+}

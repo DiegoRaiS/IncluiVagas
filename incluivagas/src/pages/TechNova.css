@@ -1,0 +1,229 @@
+/* Estrutura de base igual à TelaInicial */
+.pagina-technova {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #1d1d1d;
+  padding: 0;
+}
+
+.tela-technova {
+  width: 100%;
+  overflow: hidden;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Título em Faixa igual ao seu padrão */
+.titulo-technova-faixa {
+  background: #084a80;
+  color: white;
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  padding: 12px 10px;
+  width: 100%;
+}
+
+/* Fundo em gradiente mantendo a identidade visual */
+.conteudo-technova {
+  flex: 1;
+  min-height: calc(100vh - 230px);
+  background: linear-gradient(90deg, #58d7df 0%, #0864cc 45%, #020617 100%);
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  overflow-y: auto;
+}
+
+.container-perfil {
+  width: 100%;
+  max-width: 1100px;
+  background: rgba(3, 23, 53, 0.85); /* Fundo escuro semitransparente para destacar as letras */
+  border: 3px solid #17c7df;
+  border-radius: 12px;
+  padding: 40px;
+  box-sizing: border-box;
+  color: white;
+}
+
+/* Topo do perfil com informações alinhadas */
+.cartao-topo {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  border-bottom: 2px solid #169ca5;
+  padding-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+/* Marcador da Logo atualizado para TechNova */
+.marcador-technova {
+  width: 90px;
+  height: 90px;
+  background: #050505;
+  border: 4px solid #17c7df;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.marcador-technova img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.info-titulos {
+  flex: 1;
+}
+
+.info-titulos h1 {
+  margin: 0;
+  font-size: 38px;
+  font-weight: 700;
+  color: white;
+}
+
+.subtitulo-setor {
+  margin: 4px 0 0 0;
+  font-size: 18px;
+  color: #58d7df;
+  font-weight: 500;
+}
+
+/* Botão de Envio de Currículo Customizado */
+.botao-enviar-cv {
+  background: #17c7df;
+  color: #031735;
+  border: none;
+  padding: 14px 28px;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.botao-enviar-cv:hover {
+  background: #58d7df;
+  transform: scale(1.03);
+}
+
+/* Seção de Conteúdo de Texto e Dados */
+.secao-detalhes {
+  display: flex;
+  gap: 40px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.bloco-texto {
+  flex: 2;
+  min-width: 300px;
+}
+
+.bloco-texto h2, .secao-galeria-interna h2 {
+  font-size: 26px;
+  color: #58d7df;
+  margin-bottom: 16px;
+}
+
+.bloco-texto p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 16px;
+  color: #e2e8f0;
+}
+
+.bloco-lateral {
+  flex: 1;
+  min-width: 250px;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #169ca5;
+  height: fit-content;
+}
+
+.bloco-lateral h3 {
+  margin-top: 0;
+  font-size: 18px;
+  color: white;
+  border-bottom: 1px solid #169ca5;
+  padding-bottom: 8px;
+}
+
+.bloco-lateral ul {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0 0;
+}
+
+.bloco-lateral li {
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #cbd5e1;
+}
+
+.bloco-lateral li strong {
+  color: #58d7df;
+}
+
+/* Galeria interna em Grade */
+.secao-galeria-interna {
+  margin-top: 40px;
+}
+
+.galeria-grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.foto-item {
+  height: 150px;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 2px solid #169ca5;
+}
+
+.foto-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.foto-item img:hover {
+  transform: scale(1.05);
+}
+
+/* Botão de navegação reversa */
+.container-voltar {
+  margin-top: 40px;
+  border-top: 1px solid rgba(23, 199, 223, 0.3);
+  padding-top: 20px;
+}
+
+.botao-voltar {
+  background: transparent;
+  color: #58d7df;
+  border: 1px solid #58d7df;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.botao-voltar:hover {
+  background: rgba(88, 215, 223, 0.1);
+}

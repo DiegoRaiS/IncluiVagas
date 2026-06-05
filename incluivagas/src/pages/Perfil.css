@@ -1,0 +1,256 @@
+/* Definição de layout geral da página baseada na TelaInicial */
+.perfil-pagina {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #4ed3e5 0%, #082042 50%, #030a16 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.perfil-loading {
+  color: #ffffff;
+  font-size: 20px;
+  margin-top: 150px;
+  font-family: sans-serif;
+}
+
+/* Área interna que centraliza os itens abaixo do menu */
+.perfil-conteudo {
+  width: 100%;
+  max-width: 1200px;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* Estilização do Botão Voltar posicionado no topo esquerdo */
+.perfil-btn-voltar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  width: fit-content;
+  margin-bottom: 20px;
+  padding: 8px 0;
+  transition: opacity 0.2s ease;
+}
+
+.perfil-btn-voltar:hover {
+  opacity: 0.8;
+}
+
+/* Card central do perfil do usuário */
+.perfil-card {
+  background-color: #0b315e;
+  width: 100%;
+  max-width: 750px;
+  padding: 40px 30px;
+  border-radius: 24px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  box-sizing: border-box;
+  margin: 0 auto 40px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Container do Avatar centralizado */
+.perfil-avatar-wrapper {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Garante que a foto de perfil fique perfeitamente circular no card */
+.perfil-avatar-imagem-principal {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #4ed3e5;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+/* Textos informativos */
+.perfil-nome {
+  font-size: 26px;
+  color: #ffffff;
+  margin: 0 0 8px 0;
+  text-align: center;
+  font-weight: 600;
+}
+
+.perfil-localizacao {
+  font-size: 16px;
+  color: #9cdbe6;
+  margin: 0 0 30px 0;
+  text-align: center;
+}
+
+/* Linha com os blocos de Tags */
+.perfil-tags-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+}
+
+.perfil-tag {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 14px;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  min-width: 120px;
+  text-align: center;
+}
+
+.perfil-tag.tag-destaque {
+  background-color: rgba(78, 211, 229, 0.15);
+  border-color: rgba(78, 211, 229, 0.4);
+  color: #4ed3e5;
+}
+
+/* Blocos organizadores para cursos e línguas salvos */
+.perfil-secao-detalhes {
+  width: 100%;
+  text-align: left;
+  margin-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 12px;
+}
+
+.perfil-secao-detalhes h3 {
+  font-size: 14px;
+  color: #4ed3e5;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.perfil-lista-tags-internas {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.perfil-item-tag-doc {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 10px 14px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.perfil-item-tag-doc .nome-item {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.perfil-item-tag-doc .doc-anexo {
+  font-size: 12px;
+  color: rgba(78, 211, 229, 0.8);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Opções de navegação inferiores do Card */
+.perfil-menu-options {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.perfil-menu-item {
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 18px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.perfil-menu-item:hover {
+  background-color: rgba(78, 211, 229, 0.08);
+  border-color: rgba(78, 211, 229, 0.3);
+  transform: translateY(-2px);
+}
+
+.perfil-menu-item.item-destaque-config {
+  border-color: rgba(78, 211, 229, 0.25);
+  background-color: rgba(78, 211, 229, 0.03);
+}
+
+.menu-item-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.menu-icon-pessoal {
+  font-size: 20px;
+}
+
+.menu-text {
+  font-size: 16px;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.menu-arrow {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 14px;
+}
+
+.perfil-menu-item:hover .menu-arrow {
+  color: #4ed3e5;
+}
+
+/* Responsividade de Tela */
+@media (max-width: 600px) {
+  .perfil-card { padding: 30px 20px; }
+  .perfil-tag { width: 100%; }
+}
+
+/* Estilo específico para o botão de desconectar */
+.btn-desconectar {
+  border-color: rgba(231, 76, 60, 0.2) !important;
+  background-color: rgba(231, 76, 60, 0.05) !important;
+  margin-top: 10px; /* Espaço extra para separar do restante */
+}
+
+.btn-desconectar .menu-text {
+  color: #ff6b6b !important;
+  font-weight: 600;
+}
+
+.btn-desconectar:hover {
+  background-color: rgba(231, 76, 60, 0.15) !important;
+}
+
+.btn-desconectar .menu-icon-pessoal {
+  color: #ff6b6b;
+}
